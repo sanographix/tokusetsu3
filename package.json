@@ -28,5 +28,8 @@
   },
   "dependencies": {
     "gulp-uglify-es": "^2.0.0"
+  },
+  "overrides": {
+    "cross-spawn": "^6.0.10"
   }
 }
